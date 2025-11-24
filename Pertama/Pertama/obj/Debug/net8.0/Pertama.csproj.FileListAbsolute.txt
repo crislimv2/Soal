@@ -1,0 +1,14 @@
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\Pertama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\Pertama.AssemblyInfoInputs.cache
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\Pertama.AssemblyInfo.cs
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\Pertama.csproj.CoreCompileInputs.cache
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\bin\Debug\net8.0\Pertama.exe
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\bin\Debug\net8.0\Pertama.deps.json
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\bin\Debug\net8.0\Pertama.runtimeconfig.json
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\bin\Debug\net8.0\Pertama.dll
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\bin\Debug\net8.0\Pertama.pdb
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\Pertama.dll
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\refint\Pertama.dll
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\Pertama.pdb
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\Pertama.genruntimeconfig.cache
+C:\Users\Cris\Desktop\Soal\Pertama\Pertama\obj\Debug\net8.0\ref\Pertama.dll

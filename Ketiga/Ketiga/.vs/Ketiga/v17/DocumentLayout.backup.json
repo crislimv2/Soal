@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|c:\\users\\cris\\desktop\\soal\\ketiga\\ketiga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|c:\\users\\cris\\desktop\\soal\\ketiga\\ketiga\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|solutionrelative:appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|c:\\users\\cris\\desktop\\soal\\ketiga\\ketiga\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|c:\\users\\cris\\desktop\\soal\\ketiga\\ketiga\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|solutionrelative:controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|c:\\users\\cris\\desktop\\soal\\ketiga\\ketiga\\responsemodel\\listinvoiceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|solutionrelative:responsemodel\\listinvoiceresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|c:\\users\\cris\\desktop\\soal\\ketiga\\ketiga\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|solutionrelative:models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|c:\\users\\cris\\desktop\\soal\\ketiga\\ketiga\\models\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE8BE88-88ED-4CE2-819F-FEF60B9E1EC7}|Ketiga.csproj|solutionrelative:models\\invoicedetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ListInvoiceResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\ResponseModel\\ListInvoiceResponse.cs",
+              "RelativeDocumentMoniker": "ResponseModel\\ListInvoiceResponse.cs",
+              "ToolTip": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\ResponseModel\\ListInvoiceResponse.cs",
+              "RelativeToolTip": "ResponseModel\\ListInvoiceResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:52:43.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:25:11.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InvoiceDetail.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\Models\\InvoiceDetail.cs",
+              "RelativeDocumentMoniker": "Models\\InvoiceDetail.cs",
+              "ToolTip": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\Models\\InvoiceDetail.cs",
+              "RelativeToolTip": "Models\\InvoiceDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:24:04.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "Models\\Invoice.cs",
+              "ToolTip": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\Models\\Invoice.cs",
+              "RelativeToolTip": "Models\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:22:47.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\AppDbContext.cs",
+              "RelativeToolTip": "AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:20:57.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T06:19:09.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InvoiceController.cs",
+              "ToolTip": "C:\\Users\\Cris\\Desktop\\Soal\\Ketiga\\Ketiga\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvyYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T06:16:26.089Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
